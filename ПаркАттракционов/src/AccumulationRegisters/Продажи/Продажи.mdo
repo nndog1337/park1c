@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:AccumulationRegister xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="11a7376d-1349-45f6-af8f-ff0eddd05566">
+  <producedTypes>
+    <selectionType typeId="6d0ba20f-2039-48d6-a528-2870e52243f7" valueTypeId="fe5f27b3-f389-4ea3-96e8-670b3d2effa3"/>
+    <listType typeId="90d0cff2-6642-4427-8dd8-3a6edc5abec4" valueTypeId="43a13eb0-8d81-420b-9733-5cb75b1fcc0d"/>
+    <managerType typeId="334829b6-5b81-41ac-8582-f4597b507083" valueTypeId="d9f4cb06-4ffe-4a4c-82b3-407141986bb8"/>
+    <recordSetType typeId="b32f0117-7e19-4c24-81a5-af4641ea7d45" valueTypeId="08c895e5-394a-4fc4-b293-eff927fd8610"/>
+    <recordKeyType typeId="9917cad1-4c93-40c4-9161-d9f1e1933ac8" valueTypeId="c6ef6f5f-bade-4409-9119-44d2bffca77b"/>
+    <recordType typeId="91a3757f-2a13-4fb8-b31f-4fa5b650f481" valueTypeId="f2477c86-30b2-4c8c-bbca-c0fd4ca866bb"/>
+  </producedTypes>
+  <name>Продажи</name>
+  <synonym>
+    <key>ru</key>
+    <value>Продажи</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <registerType>Turnovers</registerType>
+  <dataLockControlMode>Managed</dataLockControlMode>
+  <enableTotalsSplitting>true</enableTotalsSplitting>
+  <resources uuid="9208e3e4-d5cf-4bbc-81c4-0a402bf71407">
+    <name>Сумма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Сумма</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>15</precision>
+        <scale>2</scale>
+        <nonNegative>true</nonNegative>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+  </resources>
+  <dimensions uuid="606c4540-df5c-429e-a22e-7837b7caf8a6">
+    <name>Аттракцион</name>
+    <synonym>
+      <key>ru</key>
+      <value>Аттракцион</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.Аттракционы</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <useInTotals>true</useInTotals>
+  </dimensions>
+</mdclass:AccumulationRegister>
