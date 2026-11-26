@@ -36,7 +36,7 @@
 	</columns>
 	<columns>
 		<id>0ac1f244-93a1-43f1-8fb2-dd83d0e039a2</id>
-		<size>4</size>
+		<size>5</size>
 		<columnsItem>
 			<index>0</index>
 			<column>
@@ -104,7 +104,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Аттракцион:</v8:content>
+							<v8:content>Тип Билета</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -112,7 +112,14 @@
 			<c>
 				<c>
 					<f>8</f>
-					<parameter>Аттракцион</parameter>
+					<parameter>Номенклатура</parameter>
+				</c>
+			</c>
+			<c>
+				<i>4</i>
+				<c>
+					<f>0</f>
+					<tl/>
 				</c>
 			</c>
 		</row>
@@ -128,7 +135,7 @@
 					<tl>
 						<v8:item>
 							<v8:lang>ru</v8:lang>
-							<v8:content>Сумма документа:</v8:content>
+							<v8:content>КоличествоПосещений:</v8:content>
 						</v8:item>
 					</tl>
 				</c>
@@ -136,14 +143,38 @@
 			<c>
 				<c>
 					<f>10</f>
+					<parameter>КоличествоПосещений</parameter>
+				</c>
+			</c>
+		</row>
+	</rowsItem>
+	<rowsItem>
+		<index>6</index>
+		<row>
+			<columnsID>0ac1f244-93a1-43f1-8fb2-dd83d0e039a2</columnsID>
+			<c>
+				<i>1</i>
+				<c>
+					<f>11</f>
+					<tl>
+						<v8:item>
+							<v8:lang>ru</v8:lang>
+							<v8:content>Сумма документа:</v8:content>
+						</v8:item>
+					</tl>
+				</c>
+			</c>
+			<c>
+				<c>
+					<f>12</f>
 					<parameter>СуммаДокумента</parameter>
 				</c>
 			</c>
 		</row>
 	</rowsItem>
 	<templateMode>true</templateMode>
-	<height>6</height>
-	<vgRows>6</vgRows>
+	<height>7</height>
+	<vgRows>7</vgRows>
 	<merge>
 		<r>4</r>
 		<c>2</c>
@@ -164,13 +195,14 @@
 		<area>
 			<type>Rows</type>
 			<beginRow>3</beginRow>
-			<endRow>5</endRow>
+			<endRow>6</endRow>
 			<beginColumn>-1</beginColumn>
 			<endColumn>-1</endColumn>
 		</area>
 	</namedItem>
 	<font faceName="Arial" height="16" bold="true" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<font faceName="Arial" height="14" bold="false" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
+	<font faceName="Arial" height="8" bold="false" italic="false" underline="false" strikeout="false" kind="Absolute" scale="100"/>
 	<format>
 		<width>16</width>
 	</format>
@@ -178,7 +210,7 @@
 		<width>640</width>
 	</format>
 	<format>
-		<width>137</width>
+		<width>152</width>
 	</format>
 	<format>
 		<width>144</width>
@@ -206,6 +238,22 @@
 		<verticalAlignment>Top</verticalAlignment>
 		<textPlacement>Wrap</textPlacement>
 		<fillType>Parameter</fillType>
+		<autoIndent>0</autoIndent>
+	</format>
+	<format>
+		<font>2</font>
+		<width>128</width>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Wrap</textPlacement>
+		<autoIndent>0</autoIndent>
+	</format>
+	<format>
+		<width>144</width>
+		<horizontalAlignment>Right</horizontalAlignment>
+		<verticalAlignment>Top</verticalAlignment>
+		<textPlacement>Block</textPlacement>
+		<fillType>Parameter</fillType>
+		<format/>
 		<autoIndent>0</autoIndent>
 	</format>
 	<format>

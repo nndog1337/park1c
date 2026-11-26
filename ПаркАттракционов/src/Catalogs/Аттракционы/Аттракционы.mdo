@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<mdclass:Catalog xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="538718ef-b259-4ecd-9efd-4b7ef6e6448e">
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="538718ef-b259-4ecd-9efd-4b7ef6e6448e">
   <producedTypes>
     <objectType typeId="47625e2c-4c72-473e-a662-4d280357dfaf" valueTypeId="385bd18c-5dab-40bd-b2eb-d0fdb30efdea"/>
     <refType typeId="3c6f98f1-8c96-4153-9cd6-5bd855c1318f" valueTypeId="3c451b00-964e-4381-88b2-8d83f05d63cc"/>
@@ -34,4 +34,19 @@
   <defaultPresentation>AsDescription</defaultPresentation>
   <editType>InDialog</editType>
   <choiceMode>BothWays</choiceMode>
+  <attributes uuid="69a157b9-b2ae-499f-ad50-4e6bb5e65f1b">
+    <name>ВидАттракциона</name>
+    <synonym>
+      <key>ru</key>
+      <value>Вид аттракциона</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.ВидыАттракционов</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
 </mdclass:Catalog>
